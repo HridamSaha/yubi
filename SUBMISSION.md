@@ -1,9 +1,9 @@
 # Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
 
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** https://github.com/HridamSaha/yubi
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Candidate Name: HRIDAM SAHA
+**Institution & Roll Identifier:VIT VELLORE and 23BCI0229
+**GitHub Repository Link:https://github.com/HridamSaha/yubi
+**Target Commit Hash:[Exact 7-to-40 character SHA]
 
 ## 1. Problem Definition
 Illiquid fixed-income bonds trade infrequently, leaving desks without reliable marks. An inference engine must output fair-value point estimates alongside mathematically grounded prediction intervals that widen automatically for higher credit risk, longer duration, or stale quotes.
